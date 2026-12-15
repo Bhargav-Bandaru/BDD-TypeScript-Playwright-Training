@@ -1,0 +1,23 @@
+{
+  "default": {
+    "paths": [
+      "tests/features/**/*.feature"
+    ],
+    "requireModule": [
+      "tsx/cjs"
+    ],
+    "require": [
+      "tests/steps/**/*.ts",
+      "tests/hooks.spec.ts"
+    ],
+    "formatOptions": {
+      "snippetInterface": "async-await"
+    },
+    "format": [
+      "progress-bar",
+      "summary",
+      "html:cucumber-report.html",
+      "json:cucumber-report.json"
+    ]
+  }
+}

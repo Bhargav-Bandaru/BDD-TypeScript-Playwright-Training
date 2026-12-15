@@ -1,0 +1,97 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-feature-functionality;verify-login-functionality",
+        "keyword": "Scenario Outline",
+        "line": 12,
+        "name": "verify login functionality",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5136038899
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3654360300
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is on the login page 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'",
+            "match": {
+              "location": "tests\\steps\\LoginPage.step.ts:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1111351300
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user enters valid username 'Admin' and password 'admin123'",
+            "match": {
+              "location": "tests\\steps\\LoginPage.step.ts:12"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1487576100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks on the login button",
+            "match": {
+              "location": "tests\\steps\\LoginPage.step.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7038000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the user should be redirected to the dashboard page",
+            "match": {
+              "location": "tests\\steps\\LoginPage.step.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1065267600
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-feature-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Feature Functionality",
+    "tags": [],
+    "uri": "tests\\features\\login.feature"
+  }
+]
